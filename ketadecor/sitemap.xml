@@ -3,17 +3,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ketadecor.de/index.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://ketadecor.de/images/scrollytelling_hero/frame_0001.jpg</image:loc>
+      <image:title>KETADECOR 3D-Scrollytelling Heiratsantrag &amp; Eheringe</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://ketadecor.de/images/32.jpg</image:loc>
-      <image:title>Heiratsantrag und Hochzeitsdekoration NRW</image:title>
+      <image:title>Heiratsantrag und Hochzeitsdekoration NRW &amp; Baden-Württemberg</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://ketadecor.de/heiratsantrag.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -23,7 +27,7 @@
   </url>
   <url>
     <loc>https://ketadecor.de/hochzeit.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -33,7 +37,7 @@
   </url>
   <url>
     <loc>https://ketadecor.de/verlobung.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -43,7 +47,7 @@
   </url>
   <url>
     <loc>https://ketadecor.de/standesamt.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -53,7 +57,7 @@
   </url>
   <url>
     <loc>https://ketadecor.de/gallery.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -63,7 +67,7 @@
   </url>
   <url>
     <loc>https://ketadecor.de/extras.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -73,43 +77,43 @@
   </url>
   <url>
     <loc>https://ketadecor.de/regionen.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://ketadecor.de/inquiry.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://ketadecor.de/faq.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://ketadecor.de/about.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://ketadecor.de/impressum.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
   </url>
   <url>
     <loc>https://ketadecor.de/datenschutz.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
   </url>
   <url>
     <loc>https://ketadecor.de/agb.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
   </url>
