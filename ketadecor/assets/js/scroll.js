@@ -326,11 +326,11 @@
   var standesamt = document.getElementById("standesamt");
   if (standesamt) setupSequence(standesamt, { offset: headerTotal });
 
-  /* 8. Finale Kontakt Transition: Weiß -> Schwarz ------------------------ */
+  /* 8. Finale Kontakt Transition: Warmes Alabaster -> Espresso Noir ------ */
   var contact = document.getElementById("kontakt");
   if (contact) {
-    gsap.fromTo(contact, { backgroundColor: "#ffffff" }, {
-      backgroundColor: "#000000",
+    gsap.fromTo(contact, { backgroundColor: "#FAF7F2" }, {
+      backgroundColor: "#181512",
       ease: "none",
       scrollTrigger: { trigger: contact, start: "top 90%", end: "top 45%", scrub: true }
     });
